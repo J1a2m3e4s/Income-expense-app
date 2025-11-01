@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>TEMPLE BY REGION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="controls">
+    <label>
+      Number of columns to display
+      <select id="colSelect">
+        <option value="2">2 Columns</option>
+        <option value="3">3 Columns</option>
+        <option value="4" selected>4 Columns</option>
+      </select>
+    </label>
+    <label>
+      <input type="checkbox" id="autoPlayChk" checked />
+      Auto Play
+    </label>
+  </div>
+
+  <div id="temple" class="templeall">
+    <div class="title-area">
+      <h1>TEMPLE BY REGION</h1>
+      <p>ค้นหาข้อมูลวัดตามภูมิภาค</p>
+    </div>
+
+    <div class="slider-shell">
+      <div class="slider-track" id="sliderTrack">
+        <div id="watthai" class="wat">
+          <img
+            id="imagewatthai"
+            class="imagewatthai2"
+            src="https://s359.thaicdn.net//pagebuilder/55049c16-3575-4da6-9853-b022ca4cc0a0.jpg"
+            alt="ภาคเหนือ"
+          />
+          <div class="wat-title">ภาคเหนือ</div>
+        </div>
+
+        <div id="watthai" class="wat">
+          <img
+            id="imagewatthai"
+            class="imagewatthai2"
+            src="https://www.agoda.com/wp-content/uploads/2024/02/6-Wat-Phra-Mahathat-Nakhon-Si-Thammarat-Temples-in-Southern-Thailand.jpg"
+            alt="ภาคใต้"
+          />
+          <div class="wat-title">ภาคใต้</div>
+        </div>
+
+        <div id="watthai" class="wat">
+          <img
+            id="imagewatthai"
+            class="imagewatthai2"
+            src="https://cms.dmpcdn.com/travel/2023/07/25/3df20a90-2ad4-11ee-9ec5-a1f402f683ed_webp_original.webp"
+            alt="ภาคกลาง"
+          />
+          <div class="wat-title">ภาคกลาง</div>
+        </div>
+
+        <div id="watthai" class="wat">
+          <img
+            id="imagewatthai"
+            class="imagewatthai2"
+            src="https://s359.thaicdn.net//pagebuilder/68f0b141-e879-427d-bd8c-e95595b1a259.jpg"
+            alt="ภาคตะวันออกเฉียงเหนือ"
+          />
+          <div class="wat-title">ภาคตะวันออก<br />เฉียงเหนือ</div>
+        </div>
+
+        <div id="watthai" class="wat">
+          <img
+            id="imagewatthai"
+            class="imagewatthai2"
+            src="https://cms.dmpcdn.com/travel/2021/04/12/c62cfdf0-9b6d-11eb-a789-5b5949f3a3f9_original.jpg"
+            alt="ภาคตะวันออก"
+          />
+          <div class="wat-title">ภาคตะวันออก</div>
+        </div>
+
+        <div id="watthai" class="wat">
+          <img
+            id="imagewatthai"
+            class="imagewatthai2"
+            src="https://cms.dmpcdn.com/travel/2020/10/27/286b80e0-1801-11eb-ab84-d705c02e81b2_original.jpg"
+            alt="ภาคตะวันตก"
+          />
+          <div class="wat-title">ภาคตะวันตก</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dots" id="dots"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
